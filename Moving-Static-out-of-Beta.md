@@ -5,3 +5,12 @@ So a few things have to happen first.
 2. The analyzer must run "in the background" and never cause QIRA startup to hang. This is the biggest blocking thing now.
 
 3. static2 must support viewing strings, have a saner toggle between flat and graph, and must show data instead of "undefined"
+
+
+What is added to static
+
+* The base program
+* ld-linux.so and friends
+* All libraries loaded at dynamic link time (but not runtime)
+
+Instructions can be run outside static & they have to be viewable.
