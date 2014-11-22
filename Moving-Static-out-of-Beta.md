@@ -12,4 +12,6 @@ So a few things have to happen first.
 * ld-linux.so and friends
 * All libraries loaded at dynamic link time (but not runtime)
 
-Instructions can be run outside static & they have to be viewable. base_memory should be removed from program and trace
+Instructions can be run outside static & they have to be viewable. base_memory should be removed from anything dynamic.
+
+Addressing the mmap problem?
