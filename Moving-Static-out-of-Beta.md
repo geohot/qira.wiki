@@ -6,8 +6,7 @@ So a few things have to happen first.
 
 3. static2 must support viewing strings, have a saner toggle between flat and graph, and must show data instead of "undefined"
 
-
-What is added to static
+# What is added to static memory store
 
 * The base program
 * ld-linux.so and friends
