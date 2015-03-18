@@ -33,6 +33,6 @@ All of these (struct definitions, dynamic instantiation rules, and dynamic insta
 
 For display, as a first cut, set the background color in the hexeditor to a new color for each struct, and colorcode the structs in the struct editor window. Looking something like (stackframe_stacked is blue, stackframe_main is purple)
 
-
+[[images/qira_struct_mockup.png]]
 
 If I had this(or if my hex-rays wasn't stupid), I wouldn't have missed fucking bookstore.
