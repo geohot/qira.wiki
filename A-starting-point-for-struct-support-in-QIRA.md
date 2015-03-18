@@ -31,6 +31,8 @@ So, in the concrete example, we have three of these for stackframe_stacked.
 
 All of these (struct definitions, dynamic instantiation rules, and dynamic instantiations) should be hand specifiable nicely in the UI, plan it first. OMG imagine being able to scroll down the stack and seeing which data comes from which function. Or the heap! Click a malloced block and see where it was malloced!!! This is my dream.
 
-For display, as a first cut, set the background color in the hexeditor to a new color for each struct, and colorcode the structs in the struct editor window. Looking something like (waiting on leet photoshop but will be sick)
+For display, as a first cut, set the background color in the hexeditor to a new color for each struct, and colorcode the structs in the struct editor window. Looking something like (stackframe_stacked is blue, stackframe_main is purple)
+
+
 
 If I had this(or if my hex-rays wasn't stupid), I wouldn't have missed fucking bookstore.
