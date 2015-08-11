@@ -32,6 +32,8 @@ Scrollbars should not be appearing.
 
 All panels must be cleanly resizable.
 
+idump.js should not have hardcoded values for the bounds of fetched clnums, as this breaks for different resolutions. Also clnum 1 is off-screen.
+
 See more issues on https://github.com/BinaryAnalysisPlatform/qira/pull/109
 
 **Installation**
