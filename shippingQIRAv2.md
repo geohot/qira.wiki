@@ -14,7 +14,11 @@ The analyzer will not ship on by default in v2, and can be pushed to v3.
 
 **dynamic code sections**
 
-Things like shellcode must work. We have to at least display the correct instruction in the dynamic view, QEMU knows these but they are not in the static database, and perhaps never will be. Currently 
+Things like shellcode must work. We have to at least display the correct instruction in the dynamic view, QEMU knows these but they are not in the static database, and perhaps never will be.
+
+**Slight Instruction Resolution**
+
+Things like "jmp qword ptr [rip + 0x200c02]" should not exist, because rip should be resolved when it's run.
 
 **IDA Integration**
 
