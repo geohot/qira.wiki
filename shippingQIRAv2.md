@@ -24,7 +24,11 @@ v2 will not ship with graph and flat drawing on by default. But to compensate, t
 
 There's a lot of glitchiness here, especially after merging the wcdocker stuff. This must be hammered out, specific bugs can be added here as we find them.
 
-All panels must be resizable. 
+Scrollbars should not be appearing.
+
+All panels must be cleanly resizable.
+
+See more issues on https://github.com/BinaryAnalysisPlatform/qira/pull/109
 
 **Installation**
 
