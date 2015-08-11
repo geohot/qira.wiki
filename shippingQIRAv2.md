@@ -10,7 +10,7 @@ If your tool is not performant, people will be frustrated and not use it. Perfor
 
 So for the v2 launch, we separate this into two parts, the analyzer and the database. The database, which holds and names and comments etc must work.
 
-The analyzer will not ship on by default in v2, and can be pushed.
+The analyzer will not ship on by default in v2, and can be pushed to v3.
 
 **dynamic code sections**
 
