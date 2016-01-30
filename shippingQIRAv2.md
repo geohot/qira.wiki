@@ -16,11 +16,11 @@ The analyzer will not ship on by default in v2, and can be pushed to v3.
 
 Things like shellcode must work. We have to at least display the correct instruction in the dynamic view, QEMU knows these but they are not in the static database, and perhaps never will be.
 
-**Instruction Resolution**
+~~**Instruction Resolution**~~
 
 Things like "jmp qword ptr [rip + 0x200c02]" should not be displayed, because rip should be resolved when it's run.
 
-**IDA Integration**
+~~**IDA Integration**~~
 
 v2 will not ship with graph and flat drawing on by default. But to compensate, the IDA plugin must be vastly improved. v2 now has names and comments in QIRA, these must be kept in sync with IDA.
 
